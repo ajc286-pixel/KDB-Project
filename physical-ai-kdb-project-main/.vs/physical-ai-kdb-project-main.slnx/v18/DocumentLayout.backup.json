@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\log.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\log.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\index.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\index.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb.toml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml.example||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb.toml.example||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\uv.lock||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:uv.lock||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\pyproject.toml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:pyproject.toml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\robotics\\benchmarks\\calvin.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\robotics\\benchmarks\\calvin.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\evidence.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\properties\\evidence.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\angle.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\properties\\angle.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\media-artifact.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\interfaces\\media-artifact.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\observation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\interfaces\\observation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\link.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\interfaces\\link.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\gripper.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\interfaces\\gripper.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\actuator.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\interfaces\\actuator.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\classes\\continuous-joint.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kdb\\ontology\\core\\classes\\continuous-joint.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 172,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "kdb.toml.example",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml.example",
+              "RelativeDocumentMoniker": "kdb.toml.example",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml.example",
+              "RelativeToolTip": "kdb.toml.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T00:15:40.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "uv.lock",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\uv.lock",
+              "RelativeDocumentMoniker": "uv.lock",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\uv.lock",
+              "RelativeToolTip": "uv.lock",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T00:15:25.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "pyproject.toml",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\pyproject.toml",
+              "RelativeDocumentMoniker": "pyproject.toml",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\pyproject.toml",
+              "RelativeToolTip": "pyproject.toml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T00:15:23.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "compose.yml",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\compose.yml",
+              "RelativeDocumentMoniker": "compose.yml",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\compose.yml",
+              "RelativeToolTip": "compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-08T00:15:17.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAtwHYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-08T00:10:06.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T00:10:03.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "log.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\log.md",
+              "RelativeDocumentMoniker": "kdb\\log.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\log.md",
+              "RelativeToolTip": "kdb\\log.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T21:07:40.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "kdb.toml",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml",
+              "RelativeDocumentMoniker": "kdb.toml",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb.toml",
+              "RelativeToolTip": "kdb.toml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T21:00:17.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+              "RelativeDocumentMoniker": "lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+              "RelativeToolTip": "lake\\data\\media\\sha256\\aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T20:28:46.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "calvin.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\robotics\\benchmarks\\calvin.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\robotics\\benchmarks\\calvin.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\robotics\\benchmarks\\calvin.md",
+              "RelativeToolTip": "kdb\\ontology\\robotics\\benchmarks\\calvin.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:45.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "evidence.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\evidence.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\properties\\evidence.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\evidence.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\properties\\evidence.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:29.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "angle.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\angle.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\properties\\angle.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\properties\\angle.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\properties\\angle.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:27.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "observation.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\observation.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\interfaces\\observation.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\observation.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\interfaces\\observation.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:21.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "media-artifact.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\media-artifact.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\interfaces\\media-artifact.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\media-artifact.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\interfaces\\media-artifact.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:20.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "link.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\link.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\interfaces\\link.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\link.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\interfaces\\link.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:20.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "gripper.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\gripper.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\interfaces\\gripper.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\gripper.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\interfaces\\gripper.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:19.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "actuator.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\actuator.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\interfaces\\actuator.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\interfaces\\actuator.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\interfaces\\actuator.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:17.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "continuous-joint.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\classes\\continuous-joint.md",
+              "RelativeDocumentMoniker": "kdb\\ontology\\core\\classes\\continuous-joint.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\ontology\\core\\classes\\continuous-joint.md",
+              "RelativeToolTip": "kdb\\ontology\\core\\classes\\continuous-joint.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:27:08.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.md",
+              "DocumentMoniker": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\index.md",
+              "RelativeDocumentMoniker": "kdb\\index.md",
+              "ToolTip": "C:\\Users\\drewc\\OneDrive\\Documents\\physical-ai-kdb-project-main\\kdb\\index.md",
+              "RelativeToolTip": "kdb\\index.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-07T20:26:30.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
